@@ -2,6 +2,10 @@
 
 A machine learning app that predicts whether an SMS message is **spam** or **not spam (ham)**. It uses TF-IDF features with a **Multinomial Naive Bayes** model and a **Streamlit** interface.
 
+## 🚀 Live demo
+
+**Try the app:** [shivalabs-sms-spam-classifier.streamlit.app](https://shivalabs-sms-spam-classifier.streamlit.app/)
+
 ## Features
 
 - Type or paste a message and get an instant prediction
