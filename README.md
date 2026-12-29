@@ -45,8 +45,8 @@ No legitimate message in the test split was marked as spam, but about 2 in 10 sp
 ## Run locally
 
 ```bash
-git clone https://github.com/shivainlabs/SMS-Classifier.git
-cd SMS-Classifier
+git clone https://github.com/shivainlabs/SMS-Spam-Classifier.git
+cd SMS-Spam-Classifier
 pip install -r requirements.txt
 streamlit run app.py
 ```
