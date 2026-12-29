@@ -15,7 +15,7 @@ A machine learning app that predicts whether an SMS message is **spam** or **not
 ## How it works
 
 1. **Clean the text:** lower case, tokenize, remove special characters and stopwords, then stem
-2. **Vectorize:** convert the cleaned text to numbers with TF-IDF
+2. **Vectorize:** convert the cleaned text to numbers with TF-IDF, using the 3,000 most frequent words
 3. **Predict:** classify with Multinomial Naive Bayes
 
 ## Results
@@ -24,11 +24,11 @@ Measured on a test split of 20% (1,034 messages):
 
 | Metric    | Score  |
 |-----------|--------|
-| Accuracy  | 95.9%  |
+| Accuracy  | 97.1%  |
 | Precision | 100.0% |
-| Recall    | 69.6%  |
+| Recall    | 78.3%  |
 
-No legitimate message in the test split was marked as spam, but about 3 in 10 spam messages were missed.
+No legitimate message in the test split was marked as spam, but about 2 in 10 spam messages were missed.
 
 ## Project structure
 
